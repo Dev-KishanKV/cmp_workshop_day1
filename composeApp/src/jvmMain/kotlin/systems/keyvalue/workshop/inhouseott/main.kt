@@ -1,0 +1,13 @@
+package systems.keyvalue.workshop.inhouseott
+
+import androidx.compose.ui.window.Window
+import androidx.compose.ui.window.application
+
+fun main() = application {
+    Window(
+        onCloseRequest = ::exitApplication,
+        title = "JustAnotherOTTApplication",
+    ) {
+        App()
+    }
+}
